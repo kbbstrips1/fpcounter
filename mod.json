@@ -1,0 +1,9 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091" },
+  "id": "local.frameperfectcounter",
+  "name": "FramePerfectCounter",
+  "version": "v0.1.0",
+  "developer": "local",
+  "description": "Solves classic levels by replaying them and measures input timing windows."
+}
